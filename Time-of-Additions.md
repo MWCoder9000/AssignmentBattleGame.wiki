@@ -2,7 +2,7 @@
 
 # Time of additions + Edits 
 
-## Edit Pushes on a different repository (This work was done on Uni PC's) 
+## Edit Pushes on a different accidentally deleted repository 
 
 1. 14/10 Initial Commit:  
 Only coded main menu screen  
